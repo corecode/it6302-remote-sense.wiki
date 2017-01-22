@@ -5,4 +5,4 @@ Plan:
 - one drive transistor for relay (DRDC3105F-7)
 - LED indicator
 - enable input: active low, short to gnd (cmos inverter, pnp transistor?)
-- power input, sense terminal inputs, outputs (Molex XH?)
+- power input, sense terminal inputs, outputs (JST XH?)
